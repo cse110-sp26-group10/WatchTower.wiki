@@ -1,5 +1,5 @@
 ### Welcome
-- [[Home | Project Overview]]
+- [[Home]]
 
 ### Getting Started
 - [[Setup & Running Locally]]
