@@ -1,5 +1,3 @@
-# Tech Stack & Repository Structure
-
 ## Technical Stack
 
 WatchTower intentionally avoids heavy third-party frameworks to maintain low performance overhead and high transparency.
