@@ -1,5 +1,3 @@
-# WatchTower Server — Supabase Setup & Development
-
 How to set up the WatchTower server with Supabase, and how to make database
 changes safely. Assumes a basic understanding of **Supabase**, **PostgreSQL**,
 and **SQL**.
