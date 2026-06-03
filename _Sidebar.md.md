@@ -6,12 +6,8 @@
 
 ### Architecture & Data
 - [[Tech Stack & Repository Structure]]
-- [[Supabase & Database Management]]
-- [[Server CORS Configuration]]
 
-### Schema Definitions
-- [[Event Signal Structure]]
-- [[Uptime Signal Structure]]
+### Additional Info
 
 ### Team & Contribution
 - [[Team Roster]]
