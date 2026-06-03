@@ -1,5 +1,3 @@
-# Setup & Running Locally
-
 This guide details how to set up the WatchTower server with Supabase and execute database changes safely without drifting from production. 
 
 The WatchTower server is a Node.js service that receives frontend tracker events and serves the monitoring dashboard. Data lives in a Supabase instance; the server communicates with it via `@supabase/supabase-js`. Switching between **local** and **remote** environments is handled strictly via `.env` flags—no code changes are required.
