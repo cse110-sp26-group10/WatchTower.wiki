@@ -3,7 +3,6 @@
 
 ### Getting Started
 - [[Setup & Running Locally]]
-- [[Pre-PR Checklist & Common Issues]]
 
 ### Architecture & Data
 - [[Tech Stack & Repository Structure]]
