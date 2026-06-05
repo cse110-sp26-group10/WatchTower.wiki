@@ -19,23 +19,45 @@ WatchTower intentionally avoids heavy third-party frameworks to maintain low per
 ```text
 WatchTower/
 ├── .github/
-│   └── workflows/                # CI/CD GitHub Actions pipelines
+│   └── workflows/                # CI GitHub Actions pipelines
 ├── admin/
-│   └── sprints/                  # Sprint logs and planning docs
+│   ├── feedback/                 # Code review #1 feedback
+│   └── sprints/                  # Sprint logs and planning docs 
+├── archive/                      # Retired early prototype
+│   ├── prototype/                # Static multi-page dashboard + server + tracker
+│   │   ├── dashboard/       
+│   │   ├── server/            
+│   │   ├── tracker/
+│   │   └── README.md
+│   └── filters.js                # Reusable event filter helpers (by type, deployment, severity, etc.) (duplicate of src/filters.js)
 ├── docs/
 │   ├── adr/                      # Architecture Decision Records (MADR format)
 │   ├── design/                   # Design artifacts and wireframes
-│   ├── specs/
-│   │   ├── MVP_DEFINITION.md
-│   │   ├── TECHNICAL_SPECS.md
-│   │   ├── CHANGELOG.md
-│   │   └── GENAI.md              # AI assistance disclosure log
-│   ├── user/                     # User personas and stories
+│   ├── process/                  # CI documentation
+│   ├── questions/                # Questions for professor
+│   ├── research/                 # Documentation for research into related products, design, and features
+│   ├── specs/                    # MVP, technical spec, changelog, GenAI log
+│   ├── testing/                  # Testing plan
+│   ├── ucd/                      # Personas, user stories, and design brief
+│   ├── user/                     # Tracker integration and user docs
 │   └── pr-template.md
 ├── src/
-│   └── assets/                   # JS, CSS, images
+│   ├── app/                      # Current app
+│   │   ├── dashboard/            # Dashboard SPA
+│   │   │   └── assets/scripts/   # pages/, components/, core/
+│   │   ├── server/               # Node API + Supabase client
+│   │   └── tracker/              # Client-side tracker
+│   ├── prototype/                # Legacy parallel of app/
+│   ├── test-app/                 # Fake storefront for tracker/integration tests
+│   └── filters.js                # Reusable event filter helpers (by type, deployment, severity, etc.)
+├── supabase/                     # DB schema, migrations, configs
 ├── tests/                        # Unit and E2E tests
+│   ├── e2e/                      # e2e workflows testing 
+│   └── unit/                     # unit tests
+├── .htmlvalidate.json
+├── .stylelintrc.json
 ├── eslint.config.js
 ├── playwright.config.js
 ├── vitest.config.js
+├── package.json
 └── README.md
