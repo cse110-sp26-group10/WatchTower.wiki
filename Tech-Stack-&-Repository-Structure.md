@@ -52,8 +52,8 @@ WatchTower/
 │   └── filters.js                # Reusable event filter helpers (by type, deployment, severity, etc.)
 ├── supabase/                     # DB schema, migrations, configs
 ├── tests/                        # Unit and E2E tests
-│   ├── e2e/                      # e2e workflows testing 
-│   └── unit/                     # unit tests
+│   ├── e2e/                      # Playwright e2e workflows testing 
+│   └── unit/                     # Vitest unit tests
 ├── .htmlvalidate.json
 ├── .stylelintrc.json
 ├── eslint.config.js
