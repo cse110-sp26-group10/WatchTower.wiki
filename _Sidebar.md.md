@@ -6,8 +6,3 @@
 
 ### Architecture & Data
 - [[Tech Stack & Repository Structure]]
-
-### Additional Info
-
-### Team & Contribution
-- [[Team Roster]]
