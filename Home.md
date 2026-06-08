@@ -65,11 +65,11 @@ Figma Workspace: https://tinyurl.com/4hcp36yr
 
 Contents:
 
-Lo-Fi Wireframes
-High-Fi Wireframes
-User Personas
-Research Infographics
-Style Guide & Design System
+* Lo-Fi Wireframes
+* High-Fi Wireframes
+* User Personas
+* Research Infographics
+* Style Guide & Design System
 
 ---
 
