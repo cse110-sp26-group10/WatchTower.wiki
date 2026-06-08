@@ -11,7 +11,7 @@ Before cloning the repo, make sure you have the following installed:
 - **Node.js 20+** — the server and all tooling require it
 - **Docker Desktop** — required for running Supabase locally ([install here](https://docs.docker.com/desktop/setup/install))
 - **VS Code** with the **Live Server** extension — for serving the dashboard locally
-- **Git** — obviously
+- **Git**
 
 ---
 
