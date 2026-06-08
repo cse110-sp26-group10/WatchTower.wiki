@@ -207,7 +207,7 @@ npx supabase db reset
 
 ---
 
-## 11. All Documentation
+## 11. Core Documentation
 
 | Document | What it covers |
 |----------|----------------|
