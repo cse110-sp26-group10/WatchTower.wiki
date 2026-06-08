@@ -78,4 +78,3 @@ Contents:
 | Branch | Description |
 |--------|-------------|
 | `main` | Stable, production-ready code |
-| `feat/new-dash-prototype` | Dashboard SPA development (actively merging into main) |
