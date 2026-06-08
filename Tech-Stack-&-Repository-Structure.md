@@ -19,45 +19,47 @@ WatchTower intentionally avoids heavy third-party frameworks to maintain low per
 ```text
 WatchTower/
 ├── .github/
-│   └── workflows/                # CI GitHub Actions pipelines
+│   └── workflows/               # GitHub Actions CI workflow
 ├── admin/
-│   ├── feedback/                 # Code review #1 feedback
-│   └── sprints/                  # Sprint logs and planning docs 
-├── archive/                      # Retired early prototype
-│   ├── prototype/                # Static multi-page dashboard + server + tracker
-│   │   ├── dashboard/       
-│   │   ├── server/            
-│   │   ├── tracker/
-│   │   └── README.md
-│   └── filters.js                # Reusable event filter helpers (by type, deployment, severity, etc.) (duplicate of src/filters.js)
+│   ├── feedback/                # Team feedback and retrospectives
+│   └── sprints/                 # Sprint planning and status documents
+├── archive/                     # Archived prototypes and legacy code
 ├── docs/
-│   ├── adr/                      # Architecture Decision Records (MADR format)
-│   ├── design/                   # Design artifacts and wireframes
-│   ├── process/                  # CI documentation
-│   ├── questions/                # Questions for professor
-│   ├── research/                 # Documentation for research into related products, design, and features
-│   ├── specs/                    # MVP, technical spec, changelog, GenAI log
-│   ├── testing/                  # Testing plan
-│   ├── ucd/                      # Personas, user stories, and design brief
-│   ├── user/                     # Tracker integration and user docs
-│   └── pr-template.md
+│   ├── adr/                     # Architecture Decision Records
+│   ├── design/                  # Design plans and artifacts
+│       └──  lo-fi wireframes    # Lo-Fi Wireframes from Figma
+│       └──  high-fi wireframes  # High-Fi Wireframes from Figma
+│       └──  study guide         # Study Guide From Figma
+│   ├── process/                 # Development process documentation
+│   ├── questions/               # Questions and notes for stakeholders
+│   ├── research/                # Research and competitive analysis
+│       └──  research infographics # Research infographics from Figma 
+│   ├── specs/                   # MVP, technical specifications, changelog
+│   ├── superpowers/             # Team superpower planning documents
+│   ├── testing/                 # Testing plans and strategy
+│   ├── ucd/                     # User-centered design artifacts
+│       └──  user persona infographics # User persona infographics from Figma 
+│   ├── user/                    # User documentation
+│   └── pr-template.md           # Pull request template
 ├── src/
-│   ├── app/                      # Current app
-│   │   ├── dashboard/            # Dashboard SPA
-│   │   │   └── assets/scripts/   # pages/, components/, core/
-│   │   ├── server/               # Node API + Supabase client
-│   │   └── tracker/              # Client-side tracker
-│   ├── prototype/                # Legacy parallel of app/
-│   ├── test-app/                 # Fake storefront for tracker/integration tests
-│   └── filters.js                # Reusable event filter helpers (by type, deployment, severity, etc.)
-├── supabase/                     # DB schema, migrations, configs
-├── tests/                        # Unit and E2E tests
-│   ├── e2e/                      # Playwright e2e workflows testing 
-│   └── unit/                     # Vitest unit tests
-├── .htmlvalidate.json
-├── .stylelintrc.json
-├── eslint.config.js
-├── playwright.config.js
-├── vitest.config.js
-├── package.json
-└── README.md
+│   ├── js/                      # Shared application scripts
+│   ├── prototype/               # Main WatchTower prototype
+│   │   ├── dashboard/           # Dashboard frontend
+│   │   ├── server/              # Backend API and notification services
+│   │   └── tracker/             # Client-side monitoring script
+│   └── test-app/               # Sample application used for testing
+├── supabase/
+│   ├── migrations/             # Database schema migrations
+│   └── seed.sql                # Seed data
+├── tests/
+│   ├── e2e/                    # Playwright end-to-end tests
+│   └── unit/                   # Vitest unit tests
+├── .gitignore
+├── .htmlvalidate.json          # HTML validation configuration
+├── .stylelintrc.json           # Stylelint configuration
+├── eslint.config.js            # ESLint configuration
+├── package.json                # Project dependencies and scripts
+├── package-lock.json
+├── playwright.config.js        # Playwright configuration
+├── vitest.config.js            # Vitest configuration
+└── README.md                   # Project overview and setup guide
