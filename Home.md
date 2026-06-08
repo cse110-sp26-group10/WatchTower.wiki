@@ -79,4 +79,3 @@ Contents:
 |--------|-------------|
 | `main` | Stable, production-ready code |
 | `feat/new-dash-prototype` | Dashboard SPA development (actively merging into main) |
-| `feat/ui-polish` | UI polish and visual refinements |
