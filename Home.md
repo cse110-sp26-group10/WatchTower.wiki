@@ -57,6 +57,22 @@ The ecosystem is split into three core moving parts:
 
 ---
 
+## Design Resources
+
+The WatchTower design artifacts, including lo-fi wireframes, high-fi wireframes, user personas, research infographics, and style guides, are maintained in Figma.
+
+Figma Workspace: https://www.figma.com/design/rFF9NQnwunN9XZw9jF6BNm/WatchTower-Product---Design?node-id=102-2&p=f&t=iDh4jg6S2oQpA3v6-0
+
+Contents:
+
+Lo-Fi Wireframes
+High-Fi Wireframes
+User Personas
+Research Infographics
+Style Guide & Design System
+
+---
+
 ## Active Branches
 
 | Branch | Description |
