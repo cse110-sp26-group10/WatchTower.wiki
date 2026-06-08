@@ -8,7 +8,7 @@ WatchTower intentionally avoids heavy third-party frameworks to maintain low per
 | **Styling** | CSS3 | Native styling patterns (no UI frameworks or preprocessors). |
 | **Logic** | Vanilla JavaScript | Clean ES6+ implementation without bundler dependencies. |
 | **Database**| Supabase / PostgreSQL | Managed backend layer with strict schema definitions. |
-| **Testing** | Jest / Vitest, Playwright | Unit validation alongside end-to-end user flow automation. |
+| **Testing** | Vitest, Playwright | Unit validation alongside end-to-end user flow automation. |
 | **CI/CD** | GitHub Actions | Automated linting and regression testing pipelines. |
 | **Docs** | JSDocs, MADR | Code-level documentation paired with Architecture Decision Records. |
 
