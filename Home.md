@@ -67,9 +67,9 @@ Contents:
 
 * Lo-Fi Wireframes
 * High-Fi Wireframes
-* User Personas
+* User Personas Infographics
 * Research Infographics
-* Style Guide & Design System
+* Style Guide 
 
 ---
 
