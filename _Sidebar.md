@@ -2,6 +2,7 @@
 - [[Home]]
 
 ### Getting Started
+- [[Onboarding]]
 - [[Setup & Running Locally]]
 
 ### Architecture & Data
