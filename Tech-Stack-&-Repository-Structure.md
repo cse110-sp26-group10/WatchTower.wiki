@@ -26,44 +26,36 @@ WatchTower/
 │   └── workflows/               # GitHub Actions CI workflow
 ├── admin/
 │   ├── feedback/                # Team feedback and retrospectives
-│   └── sprints/                 # Sprint planning and status documents
-├── archive/                     # Archived prototypes and legacy code
+│   ├── sprints/                 # Sprint planning and status documents
+│   └── pr-template.md           # Pull request template
+├── archive/                     # Archived prototypes (0526, 0601)
 ├── docs/
 │   ├── adr/                     # Architecture Decision Records
-│   ├── design/                  # Design plans and artifacts
-│       └──  lo-fi wireframes    # Lo-Fi Wireframes from Figma
-│       └──  high-fi wireframes  # High-Fi Wireframes from Figma
-│       └──  study guide         # Study Guide From Figma
-│   ├── process/                 # Development process documentation
+│   ├── design/                  # Design plans, lo-fi/hi-fi wireframes, style guide
 │   ├── questions/               # Questions and notes for stakeholders
 │   ├── research/                # Research and competitive analysis
-│       └──  research infographics # Research infographics from Figma 
 │   ├── specs/                   # MVP, technical specifications, changelog
-│   ├── superpowers/             # Team superpower planning documents
-│   ├── testing/                 # Testing plans and strategy
-│   ├── ucd/                     # User-centered design artifacts
-│       └──  user persona infographics # User persona infographics from Figma 
-│   ├── user/                    # User documentation
-│   └── pr-template.md           # Pull request template
+│   ├── testing/                 # Testing plans and CI strategy
+│   └── user/                    # User documentation, personas, user stories
 ├── src/
-│   ├── js/                      # Shared application scripts
-│   ├── prototype/               # Main WatchTower prototype
-│   │   ├── dashboard/           # Dashboard frontend
+│   ├── app/                     # Main WatchTower application
+│   │   ├── dashboard/           # Frontend SPA
 │   │   ├── server/              # Backend API and notification services
 │   │   └── tracker/             # Client-side monitoring script
-│   └── test-app/               # Sample application used for testing
+│   ├── test-app/                # Sample application used for testing
+│   └── filters.js
 ├── supabase/
-│   ├── migrations/             # Database schema migrations
-│   └── seed.sql                # Seed data
+│   ├── migrations/              # Database schema migrations
+│   └── seed.sql                 # Seed data
 ├── tests/
-│   ├── e2e/                    # Playwright end-to-end tests
-│   └── unit/                   # Vitest unit tests
+│   ├── e2e/                     # Playwright end-to-end tests
+│   └── unit/                    # Vitest unit tests
 ├── .gitignore
-├── .htmlvalidate.json          # HTML validation configuration
-├── .stylelintrc.json           # Stylelint configuration
-├── eslint.config.js            # ESLint configuration
-├── package.json                # Project dependencies and scripts
+├── .htmlvalidate.json           # HTML validation configuration
+├── .stylelintrc.json            # Stylelint configuration
+├── eslint.config.js             # ESLint configuration
+├── package.json                 # Project dependencies and scripts
 ├── package-lock.json
-├── playwright.config.js        # Playwright configuration
-├── vitest.config.js            # Vitest configuration
-└── README.md                   # Project overview and setup guide
+├── playwright.config.js         # Playwright configuration
+├── vitest.config.js             # Vitest configuration
+└── README.md                    # Project overview and setup guide
