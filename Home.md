@@ -38,6 +38,47 @@ The Dashboard SPA communicates exclusively with the Node.js server — it does *
 | Prakhar Shah | [@prs-016](https://github.com/prs-016) |
  
 ---
+
+## Repository Structure
+
+```
+WatchTower/
+├── .github/
+│   └── workflows/                # GitHub Actions CI workflow
+├── admin/
+│   ├── feedback/                 # Team feedback and retrospectives
+│   ├── sprints/                  # Sprint planning and status documents
+│   └── pr-template.md            # Pull request template
+├── archive/                      # Archived prototypes and legacy code
+├── docs/
+│   ├── adr/                      # Architecture Decision Records
+│   ├── design/                   # Design plans and artifacts
+│   ├── questions/                # Questions and notes for stakeholders
+│   ├── research/                 # Research and competitive analysis
+│   ├── specs/                    # MVP, technical specifications, changelog
+│   ├── testing/                  # Testing plans and CI strategy
+│   └── user/                     # User documentation and personas
+├── src/
+│   ├── app/                      # Main WatchTower application
+│   ├── test-app/                 # Sample application used for testing
+│   └── filters.js
+├── supabase/
+│   ├── migrations/               # Database schema migrations
+│   └── seed.sql                  # Seed data
+├── tests/
+│   ├── e2e/                      # Playwright end-to-end tests
+│   └── unit/                     # Vitest unit tests
+├── .gitignore
+├── .htmlvalidate.json            # HTML validation configuration
+├── .stylelintrc.json             # Stylelint configuration
+├── eslint.config.js              # ESLint configuration
+├── package.json                  # Project dependencies and scripts
+├── package-lock.json
+├── playwright.config.js          # Playwright configuration
+├── vitest.config.js              # Vitest configuration
+└── README.md                     # Project overview and setup guide
+```
+---
  
 ## Key Documentation
  
