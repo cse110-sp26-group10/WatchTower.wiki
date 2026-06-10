@@ -53,9 +53,25 @@ SUPABASE_SERVICE_ROLE_KEY=<the service_role / "Secret" key from supabase status>
 # Remote (comment out local above, uncomment these for remote)
 # SUPABASE_URL=https://ghlddzvbhbztilheeuai.supabase.co
 # SUPABASE_SERVICE_ROLE_KEY=<service_role key from Supabase dashboard → Settings → API>
+
+# Email notifications (Gmail SMTP via NodeMailer)
+# Without these, email alerts are skipped and push notifications still work.
+SMTP_USER=your.alerts@gmail.com
+SMTP_PASS=your16charapppassword
+SMTP_FROM=WatchTower <your.alerts@gmail.com>
 ```
 
 > Use the **service_role** key, not the anon key — all tables have RLS enabled so the anon key gets blocked.
+
+#### Getting a Gmail App Password for SMTP
+
+The server sends email alerts over Gmail SMTP. Gmail requires an **App Password** (not your regular password) when 2FA is enabled:
+
+1. Create (or designate) a Google account for WatchTower alerts.
+2. Enable **2-Step Verification** — Google account → Security → 2-Step Verification.
+3. Generate an App Password — Google account → Security → 2-Step Verification → **App passwords** → create one named "WatchTower".
+4. Copy the 16-character password (no spaces) into `SMTP_PASS`.
+5. Set `SMTP_USER` and `SMTP_FROM` to the Gmail address of that account.
 
 ---
 
@@ -144,8 +160,12 @@ Monitored site (tracker.js)
   Node.js server (server.js)
         ↓  supabase-js
   Supabase PostgreSQL
-        ↑  GET /api/events, /api/uptime, etc.
+
   Dashboard SPA (data-store.js polls every 5s)
+        ↓  GET /api/events, /api/uptime, etc.
+  Node.js server (server.js)
+        ↓  supabase-js
+  Supabase PostgreSQL
 ```
 
 ### Authentication
@@ -157,11 +177,12 @@ Monitored site (tracker.js)
 - A user can own or be shared into multiple projects
 - Permission levels: **Owner**, **Co-Owner**, **Viewer**
 - The project filter in the top bar scopes all dashboard cards to the selected project
+- **Note:** Project sharing is not yet exposed in the dashboard UI — it must be performed by sending HTTP requests manually (e.g. via the browser console or a tool like curl/Postman)
 
 ### Notifications
 - When a monitored site goes down or error thresholds are exceeded, the server sends:
   - An **email** via NodeMailer (Gmail SMTP) with a full HTML incident report
-  - A **push notification** via ntfy (topic prefixed with `WatchTower/`)
+  - A **push notification** via ntfy (topic prefixed with `WatchTower_`, followed by a UUID associated with the user's account)
 
 ---
 
