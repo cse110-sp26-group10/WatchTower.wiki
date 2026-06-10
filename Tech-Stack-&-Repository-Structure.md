@@ -7,52 +7,63 @@ WatchTower intentionally avoids heavy third-party frameworks to maintain low per
 | **Markup** | HTML5 | Semantically structured markup. |
 | **Styling** | CSS3 | Native styling patterns (no UI frameworks or preprocessors). |
 | **Logic** | Vanilla JavaScript | Clean ES6+ implementation without bundler dependencies. |
-| **Database**| Supabase / PostgreSQL | Managed backend layer with strict schema definitions. |
+| **Backend** | Node.js | HTTP server handling all API routes, event ingestion, and uptime monitoring. |
+| **Database** | Supabase / PostgreSQL | Managed backend layer with strict schema definitions. |
+| **Auth** | Supabase Auth | Email/password login with session management. |
+| **Notifications** | NodeMailer, ntfy | Email alerts via Gmail SMTP and push notifications via ntfy. |
 | **Testing** | Vitest, Playwright | Unit validation alongside end-to-end user flow automation. |
-| **CI/CD** | GitHub Actions | Automated linting and regression testing pipelines. |
-| **Docs** | JSDocs, MADR | Code-level documentation paired with Architecture Decision Records. |
+| **Linting** | ESLint, html-validate, Stylelint | JS, HTML, and CSS validation enforced in CI. |
+| **CI/CD** | GitHub Actions | Automated linting, testing, and security audit pipelines. |
+| **Docs** | JSDoc, MADR | Code-level documentation paired with Architecture Decision Records. |
 
 ---
 
 ## Repository Structure
 
-```
+```text
 WatchTower/
 ├── .github/
-│   └── workflows/                # GitHub Actions CI workflow
+│   └── workflows/               # GitHub Actions CI workflow
 ├── admin/
-│   ├── feedback/                 # Team feedback and retrospectives
-│   ├── sprints/                  # Sprint planning and status documents
-│   └── pr-template.md            # Pull request template
-├── archive/                      # Archived prototypes and legacy code
+│   ├── feedback/                # Team feedback and retrospectives
+│   └── sprints/                 # Sprint planning and status documents
+├── archive/                     # Archived prototypes and legacy code
 ├── docs/
-│   ├── adr/                      # Architecture Decision Records
-│   ├── design/                   # Design plans and artifacts
-│   ├── questions/                # Questions and notes for stakeholders
-│   ├── research/                 # Research and competitive analysis
-│   ├── specs/                    # MVP, technical specifications, changelog
-│   ├── testing/                  # Testing plans and strategy
-│   └── user/                     # User documentation
-├── node_modules/
+│   ├── adr/                     # Architecture Decision Records
+│   ├── design/                  # Design plans and artifacts
+│       └──  lo-fi wireframes    # Lo-Fi Wireframes from Figma
+│       └──  high-fi wireframes  # High-Fi Wireframes from Figma
+│       └──  study guide         # Study Guide From Figma
+│   ├── process/                 # Development process documentation
+│   ├── questions/               # Questions and notes for stakeholders
+│   ├── research/                # Research and competitive analysis
+│       └──  research infographics # Research infographics from Figma 
+│   ├── specs/                   # MVP, technical specifications, changelog
+│   ├── superpowers/             # Team superpower planning documents
+│   ├── testing/                 # Testing plans and strategy
+│   ├── ucd/                     # User-centered design artifacts
+│       └──  user persona infographics # User persona infographics from Figma 
+│   ├── user/                    # User documentation
+│   └── pr-template.md           # Pull request template
 ├── src/
-│   ├── app/                      # Main WatchTower application
-│   ├── test-app/                 # Sample application used for testing
-│   ├── .gitkeep
-│   └── filters.js
+│   ├── js/                      # Shared application scripts
+│   ├── prototype/               # Main WatchTower prototype
+│   │   ├── dashboard/           # Dashboard frontend
+│   │   ├── server/              # Backend API and notification services
+│   │   └── tracker/             # Client-side monitoring script
+│   └── test-app/               # Sample application used for testing
 ├── supabase/
-│   ├── .branches/
-│   ├── .temp/
-│   └── migrations/               # Database schema migrations
+│   ├── migrations/             # Database schema migrations
+│   └── seed.sql                # Seed data
 ├── tests/
-│   ├── e2e/                      # Playwright end-to-end tests
-│   └── unit/                     # Vitest unit tests
+│   ├── e2e/                    # Playwright end-to-end tests
+│   └── unit/                   # Vitest unit tests
 ├── .gitignore
-├── .htmlvalidate.json            # HTML validation configuration
-├── .stylelintrc.json             # Stylelint configuration
-├── eslint.config.js              # ESLint configuration
-├── package.json                  # Project dependencies and scripts
+├── .htmlvalidate.json          # HTML validation configuration
+├── .stylelintrc.json           # Stylelint configuration
+├── eslint.config.js            # ESLint configuration
+├── package.json                # Project dependencies and scripts
 ├── package-lock.json
-├── playwright.config.js          # Playwright configuration
-├── vitest.config.js              # Vitest configuration
-└── README.md                     # Project overview and setup guide
-```
+├── playwright.config.js        # Playwright configuration
+├── vitest.config.js            # Vitest configuration
+└── README.md                   # Project overview and setup guide
