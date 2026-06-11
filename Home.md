@@ -18,7 +18,7 @@ The ecosystem is split into three core moving parts:
 2. **The Database:** Managed via Supabase (PostgreSQL), utilizing Row Level Security (RLS) to enforce data integrity.
 3. **The Dashboard:** A lean, vanilla JavaScript single-page application (SPA) optimized to render telemetry streams with zero framework overhead.
 ### Data Flow
-The Dashboard SPA communicates exclusively with the Node.js server — it does **not** interact with Supabase directly. The Node.js server is solely responsible for all Supabase PostgreSQL operations (reads and writes). If reviewing the data flow chart, note that any appearance of the Dashboard SPA fetching data directly from Supabase is a misrepresentation; all database access is proxied through the server.
+The Dashboard SPA communicates exclusively with the Node.js server — it does **not** interact with Supabase directly. The Node.js server is solely responsible for all Supabase PostgreSQL operations (reads and writes). 
   
 ---
 
