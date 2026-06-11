@@ -23,39 +23,36 @@ WatchTower intentionally avoids heavy third-party frameworks to maintain low per
 ```text
 WatchTower/
 ├── .github/
-│   └── workflows/               # GitHub Actions CI workflow
+│   └── workflows/                # GitHub Actions CI workflow
 ├── admin/
-│   ├── feedback/                # Our feedback during code review
-│   ├── sprints/                 # Sprint planning and status documents
-│   └── pr-template.md           # Pull request template
-├── archive/                     # Archived prototypes and legacy code
+│   ├── feedback/                 # Our feedback during code review
+│   ├── sprints/                  # Sprint planning and status documents
+│   └── pr-template.md            # Pull request template
+├── archive/                      # Archived prototypes and legacy code
 ├── docs/
-│   ├── adr/                     # Architecture Decision Records
-│   ├── design/                  # Design plans, lo-fi/hi-fi wireframes, style guide
-│   ├── questions/               # Questions and notes for stakeholders
-│   ├── research/                # Research and competitive analysis
-│   ├── specs/                   # MVP, technical specifications, changelog
-│   ├── testing/                 # Testing plans and CI strategy
-│   └── user/                    # User documentation, personas, user stories
+│   ├── adr/                      # Architecture Decision Records
+│   ├── design/                   # Design plans and artifacts
+│   ├── questions/                # Questions and notes for stakeholders
+│   ├── research/                 # Research and competitive analysis
+│   ├── specs/                    # MVP, technical specifications, changelog
+│   ├── testing/                  # Testing plans and CI strategy
+│   └── user/                     # User documentation and personas
 ├── src/
-│   ├── app/                     # Main WatchTower application
-│   │   ├── dashboard/           # Frontend SPA
-│   │   ├── server/              # Backend API and notification services
-│   │   └── tracker/             # Client-side monitoring script
-│   ├── test-app/                # Sample application used for testing
+│   ├── app/                      # Main WatchTower application
+│   ├── test-app/                 # Sample application used for testing
 │   └── filters.js
 ├── supabase/
-│   ├── migrations/              # Database schema migrations
-│   └── seed.sql                 # Seed data
+│   ├── migrations/               # Database schema migrations
+│   └── seed.sql                  # Seed data
 ├── tests/
-│   ├── e2e/                     # Playwright end-to-end tests
-│   └── unit/                    # Vitest unit tests
+│   ├── e2e/                      # Playwright end-to-end tests
+│   └── unit/                     # Vitest unit tests
 ├── .gitignore
-├── .htmlvalidate.json           # HTML validation configuration
-├── .stylelintrc.json            # Stylelint configuration
-├── eslint.config.js             # ESLint configuration
-├── package.json                 # Project dependencies and scripts
+├── .htmlvalidate.json            # HTML validation configuration
+├── .stylelintrc.json             # Stylelint configuration
+├── eslint.config.js              # ESLint configuration
+├── package.json                  # Project dependencies and scripts
 ├── package-lock.json
-├── playwright.config.js         # Playwright configuration
-├── vitest.config.js             # Vitest configuration
-└── README.md                    # Project overview and setup guide
+├── playwright.config.js          # Playwright configuration
+├── vitest.config.js              # Vitest configuration
+└── README.md                     # Project overview and setup guide
