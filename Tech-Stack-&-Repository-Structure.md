@@ -28,7 +28,7 @@ WatchTower/
 │   ├── feedback/                # Our feedback during code review
 │   ├── sprints/                 # Sprint planning and status documents
 │   └── pr-template.md           # Pull request template
-├── archive/                     # Archived prototypes (0526, 0601)
+├── archive/                     # Archived prototypes and legacy code
 ├── docs/
 │   ├── adr/                     # Architecture Decision Records
 │   ├── design/                  # Design plans, lo-fi/hi-fi wireframes, style guide
