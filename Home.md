@@ -126,4 +126,19 @@ Project sharing/permissions is implemented as an extra feature but is **not curr
 | Branch | Description |
 |--------|-------------|
 | `main` | Stable, production-ready code |
+
+## Team 10 Roster
+Built by our amazing 10x developers below! :)
+| Name | GitHub |
+|------|--------|
+| Nicole Sutedja | [@nicolesutedja](https://github.com/nicolesutedja) |
+| Evan Marriott | [@evangmarriott](https://github.com/evangmarriott) |
+| Aron Wu | [@arw008-droid](https://github.com/arw008-droid) |
+| Bethany Miyamoto | [@b3-m0](https://github.com/b3-m0) |
+| Jensen Guo | [@jguo55](https://github.com/jguo55) |
+| Kaley Chung | [@chungkaley](https://github.com/chungkaley) |
+| Xuanye Wang | [@KeeevinW](https://github.com/KeeevinW) |
+| Benedict Luis | [@bluis1](https://github.com/bluis1) |
+| Han Yang-Lin | [@hyanglin0](https://github.com/hyanglin0) |
+| Prakhar Shah | [@prs-016](https://github.com/prs-016) |
  
