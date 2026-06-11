@@ -19,24 +19,7 @@ The ecosystem is split into three core moving parts:
 3. **The Dashboard:** A lean, vanilla JavaScript single-page application (SPA) optimized to render telemetry streams with zero framework overhead.
 ### Data Flow
 The Dashboard SPA communicates exclusively with the Node.js server — it does **not** interact with Supabase directly. The Node.js server is solely responsible for all Supabase PostgreSQL operations (reads and writes). If reviewing the data flow chart, note that any appearance of the Dashboard SPA fetching data directly from Supabase is a misrepresentation; all database access is proxied through the server.
- 
----
- 
-## Team
- 
-| Name | GitHub |
-|------|--------|
-| Nicole Sutedja | [@nicolesutedja](https://github.com/nicolesutedja) |
-| Evan Marriott | [@evangmarriott](https://github.com/evangmarriott) |
-| Aron Wu | [@arw008-droid](https://github.com/arw008-droid) |
-| Bethany Miyamoto | [@b3-m0](https://github.com/b3-m0) |
-| Jensen Guo | [@jguo55](https://github.com/jguo55) |
-| Kaley Chung | [@chungkaley](https://github.com/chungkaley) |
-| Xuanye Wang | [@KeeevinW](https://github.com/KeeevinW) |
-| Benedict Luis | [@bluis1](https://github.com/bluis1) |
-| Han Yang-Lin | [@hyanglin0](https://github.com/hyanglin0) |
-| Prakhar Shah | [@prs-016](https://github.com/prs-016) |
- 
+  
 ---
 
 ## Repository Structure
